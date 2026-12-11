@@ -1,0 +1,8 @@
+node_modules
+dist
+dev-dist
+*.local
+.DS_Store
+# never commit personal workout data
+*.xrcs.json
+xrcs-backup-*.json
